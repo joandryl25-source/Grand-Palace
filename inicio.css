@@ -1,0 +1,149 @@
+body {
+    background-color: rgb(15, 15, 15);
+    color: white;
+}
+.titulo {
+    text-align: center;
+    font-size: 25px;
+}
+footer{
+    background-color: black;
+    display: flex;
+    width: 1304px;
+    margin-top: -8px;
+    margin-left: -8px;
+}
+h2 {
+    color: white;
+    padding: 1px;
+    font-size: 30px;
+    margin-left: 20px;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    cursor: default;
+}
+button {
+    background-color: goldenrod;
+
+    padding: 10px;
+    width: 220px;
+    height: 50px;
+    font-size: 16px;
+    border-color: rgba(240, 248, 255, 0);
+    font-family: 'Poppins', sans-serif;;
+    -webkit-text-stroke: 0.3px black;
+    cursor: pointer;
+    margin-left: -35px;
+}
+.p {
+    margin-left: 36.7%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    padding: 10px;
+    color: white;
+    cursor: default;
+}
+.navegacion {
+    margin-top: 32px;
+    margin-left: 490px;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+}
+a {
+    color: white;
+    text-decoration: none;
+    margin-left: 40px;
+}
+h1 {
+    font-size: 70px;
+    font-family: 'Playfair Display', serif;
+}
+.subtitulo {
+    font-size: 25px;
+    margin-right: 33%;
+    margin-top: -45px;
+    margin-left: 33%;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 5px;
+}
+h3 {
+
+    font-size: 40px;
+    margin-left: 10px;
+    font-family: 'Playfair Display', serif;
+}
+.footer {
+    position: fixed;
+}
+.eventos {
+    margin-top: -10px;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+.footerabajo {
+    margin-bottom: -18px;
+}
+p {
+
+    padding: 10px;
+}
+img {
+    border-radius: 2px;
+    margin-top: 26px;
+    margin-left: 10px;
+    margin-right: -10px;
+}
+.cajadescuento {
+    background-color: rgba(255, 255, 255, 0.1);
+
+    max-width: 55%;
+    border-radius: 10px;
+    padding: 3px;
+    margin: 10px;
+}
+h4 {
+    margin-left: 10px;
+    font-size: 25px;
+    font-family: 'Playfair Display', serif;
+}
+li {
+    margin-left: -15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px
+}
+.cajaevento {
+    background-color: rgba(255, 255, 255, 0.1);
+
+    max-width: 50%;
+    border-radius: 10px;
+    padding: 3px;
+    margin: 10px;
+}
+.cajaayuda {
+    background-color: rgba(255, 255, 255, 0.1);
+
+    max-width: 70%;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    margin-left: 170px;
+}
+.cajatodo {
+    display: flex;
+}
+.botonayuda {
+    width: 200px;
+    height: 50px;
+    margin: auto;
+    font-size: 15px;
+    border-radius: 5px;
+}
+.payuda {
+    font-size: 15px;
+    margin-top: -10px;
+    font-family: 'Poppins', sans-serif;
+}
+.anavegacion {
+    margin-left: 0px;
+}
